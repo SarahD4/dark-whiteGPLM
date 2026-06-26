@@ -1,0 +1,7 @@
+Task,Scoring Model,Positive Class,Negative Class,AUROC,CI 95% lo,CI 95% hi,N pos,N neg
+Dark vs Random Full (Dark model),Dark,Dark,Random Full,0.9901,0.9867,0.9932,1000,1000
+Dark vs Random Algae (Dark model),Dark,Dark,Random Algae,0.7662,0.7452,0.7866,1000,1000
+White vs Random Full (White model),White,White,Random Full,0.9989,0.9978,0.9997,1000,1000
+Algae vs Random Algae (Algae model),Algae,Algae,Random Algae,0.7058,0.682,0.7283,1000,1000
+Dark vs White (Dark model),Dark,Dark,White,0.5062,0.4806,0.5316,1000,1000
+Dark vs White (White model),White,Dark,White,0.3402,0.317,0.3643,1000,1000

@@ -1,0 +1,6 @@
+Dataset,Val Loss (nats),Perplexity,Excess over Floor (nats),Excess over Floor (bits),Learnability Score (%)
+White,2.653463,14.2031,0.339706,0.490092,100.0
+Algae,2.717807,15.1471,0.275362,0.397263,81.06
+Dark,2.754862,15.7189,0.238307,0.343804,70.15
+Random Algae,2.854525,17.3662,0.138644,0.200021,40.81
+Random Full,2.993169,19.9488,0.0,0.0,0.0

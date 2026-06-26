@@ -1,24 +1,27 @@
-# Model checkpoints (too large for GitHub)
+# ── Large binary files — hosted on HuggingFace, not GitHub ───────────────────
+# Checkpoints
 out/ckpt.pt
 dark_40ki_standard/ckpt.pt
+out_*/ckpt.pt
 *.pt
 
-# Large data files
-data/*/input.txt
+# Tokenised data (reproducible from input.txt + prepare.py; also on HF)
 data/*/train.bin
 data/*/val.bin
+
+# Source FASTAs and raw sequence text (on HF)
+data/*/input.txt
 data/*/*.fasta
 
-# Python cache
+# ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
 *.pyc
+*.pyo
 
-# Output files
+# ── Output / run artefacts ────────────────────────────────────────────────────
 *_output.csv
+wandb/
 
-# OS files
+# ── OS ────────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
-
-# Wandb logs
-wandb/

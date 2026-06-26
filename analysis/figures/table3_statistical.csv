@@ -1,0 +1,7 @@
+Comparison,ΔVal Loss,Mean Δ (last 10),CI 95% lo,CI 95% hi,Cohen's d,MWU p-value,Significant
+White vs Dark,-0.101399,-0.09813,-0.100447,-0.095845,35.622,0.0001,Yes
+Dark vs Random Full,-0.238307,-0.238531,-0.240182,-0.236859,118.949,0.0001,Yes
+Dark vs Random Algae,-0.099663,-0.098103,-0.099472,-0.09667,58.232,0.0001,Yes
+Algae vs Random Algae,-0.136718,-0.130644,-0.132484,-0.129009,62.186,0.0001,Yes
+White vs Random Full,-0.339706,-0.336661,-0.338754,-0.334589,135.963,0.0001,Yes
+White vs Algae,-0.064344,-0.065589,-0.068108,-0.063013,21.666,0.0001,Yes
