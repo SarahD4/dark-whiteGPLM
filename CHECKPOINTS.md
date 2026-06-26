@@ -102,8 +102,11 @@ If you use these checkpoints or data, please cite this repository:
 ```
 @software{dark-whiteGPLM,
   author = {SarahD4},
-  title  = {dark-whiteGPLM},
+  title  = {dark-whiteGPLM: Character-level protein language models for marine microalgae proteomes},
   year   = {2026},
+  doi    = {10.5281/zenodo.20933333},
   url    = {https://github.com/SarahD4/dark-whiteGPLM}
 }
 ```
+
+Zenodo archive: https://doi.org/10.5281/zenodo.20933333
