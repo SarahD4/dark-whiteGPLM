@@ -108,7 +108,7 @@ def upload_data(api):
 
 Character-level protein-sequence datasets used to train five GPT-2 Small models.
 See the model repo at https://huggingface.co/{MODEL_REPO_ID} and the code at
-https://github.com/{HF_USERNAME}/dark-whiteGPLM for full details.
+https://github.com/SarahD4/dark-whiteGPLM for full details.
 
 ## Contents
 

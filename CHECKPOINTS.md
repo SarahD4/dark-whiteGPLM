@@ -101,9 +101,9 @@ If you use these checkpoints or data, please cite this repository:
 
 ```
 @software{dark-whiteGPLM,
-  author = {SarahDaakour},
+  author = {SarahD4},
   title  = {dark-whiteGPLM},
   year   = {2026},
-  url    = {https://github.com/SarahDaakour/dark-whiteGPLM}
+  url    = {https://github.com/SarahD4/dark-whiteGPLM}
 }
 ```
