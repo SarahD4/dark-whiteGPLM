@@ -24,7 +24,7 @@ from pathlib import Path
 from huggingface_hub import HfApi, create_repo, upload_file, upload_folder
 
 # ── Configuration ─────────────────────────────────────────────────────────────
-HF_USERNAME      = os.environ.get('HF_USERNAME', 'kouroshSA')
+HF_USERNAME      = os.environ.get('HF_USERNAME', 'SarahDaakour')
 MODEL_REPO_ID    = f'{HF_USERNAME}/dark-whiteGPLM'
 DATASET_REPO_ID  = f'{HF_USERNAME}/dark-whiteGPLM-data'
 

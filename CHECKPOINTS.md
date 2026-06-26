@@ -7,7 +7,7 @@ Hugging Face.  This repository contains only code, configs, and analysis scripts
 
 ## Model Checkpoints — Hugging Face Model Hub
 
-**Repository:** https://huggingface.co/kouroshSA/dark-whiteGPLM
+**Repository:** https://huggingface.co/SarahDaakour/dark-whiteGPLM
 
 Five GPT-2 Small checkpoints (~982 MB each, ~4.9 GB total):
 
@@ -37,7 +37,7 @@ model.eval()
 
 ## Training Data — Hugging Face Dataset Hub
 
-**Repository:** https://huggingface.co/datasets/kouroshSA/dark-whiteGPLM-data
+**Repository:** https://huggingface.co/datasets/SarahDaakour/dark-whiteGPLM-data
 
 | Path | Description | Size |
 |---|---|---|
@@ -101,9 +101,9 @@ If you use these checkpoints or data, please cite this repository:
 
 ```
 @software{dark-whiteGPLM,
-  author = {kouroshSA},
+  author = {SarahDaakour},
   title  = {dark-whiteGPLM},
   year   = {2026},
-  url    = {https://github.com/kouroshSA/dark-whiteGPLM}
+  url    = {https://github.com/SarahDaakour/dark-whiteGPLM}
 }
 ```
